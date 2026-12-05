@@ -1,5 +1,0 @@
-cd ~/robotic_arm_ws
-source /opt/ros/humble/setup.bash
-source install/setup.bash
-
-ros2 launch arm_controller full_demo.launch.py dry_run:=false port:=/dev/ttyACM0
